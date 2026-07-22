@@ -147,5 +147,5 @@
 
 ## 8. 权限说明
 
-原作者：纯白约定 https://github.com/diduweiwu
-所有代码基于原脚本修改，最终由Codex重构。
+- 原作者：[纯白约定](https://github.com/diduweiwu/wechat-reader-ext)
+- 所有代码基于原脚本修改，最终由Codex重构。
